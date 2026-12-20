@@ -1,6 +1,6 @@
 cask "dove" do
-  version "0.1.3"
-  sha256 "2632160ab6a5976cea94869f5d414f0f79a01a534e6f7cb78c2807eb0b628faa"
+  version "0.1.4"
+  sha256 "8732eeab393bb2de7bc30b713818621a1fe0b1e8750c6b83d69e33353103938f"
 
   url "https://github.com/doveide/dove/releases/download/v#{version}/dove-#{version}-arm64.dmg"
   name "dove"
